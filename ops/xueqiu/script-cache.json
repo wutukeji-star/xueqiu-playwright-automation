@@ -1,0 +1,50 @@
+{
+  "login": {
+    "lastRun": "2026-03-12T03:35:17.879Z",
+    "success": true,
+    "message": "登录成功！已保存登录状态到: /Users/user/.openclaw/workspace/skills/xueqiu-playwright-automation/ops/xueqiu/cookies/xueqiu-state.json",
+    "artifacts": {}
+  },
+  "browse": {
+    "lastRun": "2026-03-13T05:48:20.688Z",
+    "success": true,
+    "message": "抓取 9 条帖子",
+    "artifacts": {
+      "screenshotPath": "/Users/user/.openclaw/workspace/skills/xueqiu-playwright-automation/ops/runs/xueqiu-1773380785202/browse-view.png",
+      "domPath": "/Users/user/.openclaw/workspace/skills/xueqiu-playwright-automation/ops/runs/xueqiu-1773380785202/browse-dom.json"
+    }
+  },
+  "post-discussion": {
+    "lastRun": "2026-03-11T09:59:32.743Z",
+    "success": true,
+    "message": "已尝试发布讨论",
+    "artifacts": {}
+  },
+  "like": {
+    "lastRun": "2026-03-13T05:49:04.642Z",
+    "success": true,
+    "message": "已尝试点赞 https://xueqiu.com/8742260312/379238113",
+    "artifacts": {}
+  },
+  "search": {
+    "lastRun": "2026-03-11T05:58:25.048Z",
+    "success": true,
+    "message": "搜索「苹果」找到 10 条帖子",
+    "artifacts": {
+      "screenshotPath": "/Users/user/.openclaw/workspace/skills/xueqiu-playwright-automation/ops/runs/search-view.png",
+      "domPath": "/Users/user/.openclaw/workspace/skills/xueqiu-playwright-automation/ops/runs/search-dom.json"
+    }
+  },
+  "comment": {
+    "lastRun": "2026-03-13T05:49:40.123Z",
+    "success": false,
+    "message": "page.screenshot: Protocol error (Page.captureScreenshot): Unable to capture screenshot\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n",
+    "artifacts": {}
+  },
+  "details": {
+    "lastRun": "2026-03-13T03:18:53.062Z",
+    "success": true,
+    "message": "已导出帖子详情",
+    "artifacts": {}
+  }
+}
